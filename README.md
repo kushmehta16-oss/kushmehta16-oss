@@ -1,0 +1,33 @@
+# Hi, I'm Kushagar 👋
+
+I'm a Senior Product Manager in London who builds with AI as well as writing the specs for it.
+
+I turn the repetitive parts of product work into small, reusable agent skills: finding the signal in customer feedback, writing the brief, breaking it into epics, and shipping the docs. The ones I use and experiment with live in **[ai-pm-skills](https://github.com/kushmehta16-oss/ai-pm-skills)**.
+
+### What I'm building
+
+| | Skill | What it does |
+|---|---|---|
+| 🔎 | [app-feedback-scraper](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/discovery/app-feedback-scraper) | Pulls Reddit, Play Store and App Store feedback into one categorised workbook |
+| 🎯 | [signal-vs-noise](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/discovery/signal-vs-noise) | Grades evidence and turns it into bets with metrics, risks and kill criteria |
+| 🤝 | [renewal-risk-agent](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/customer-success/renewal-risk-agent) | Finds churn risk before renewal from Salesforce, call and usage signals, then writes the product requirements |
+| 📈 | [peer-benchmarking](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/peer-benchmarking) | Ranks an account against its peers and shows where the gaps are |
+| 🥊 | [competitor-analysis](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/competitor-analysis) | Builds a competitor matrix where every claim has a source and a date |
+| 📉 | [funnel-decomposition](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/funnel-decomposition) | Shows whether a drop in sign-ups came from traffic or conversion |
+| 🗂️ | [kaggle-dataset-explorer](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/kaggle-dataset-explorer) | Downloads and profiles public datasets for quick prototypes |
+| 📝 | [product-brief](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/product-brief) | Researches a problem and drafts a structured brief in Notion |
+| 🧩 | [work-breakdown](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/work-breakdown) | Turns a brief into Jira epics and stories with acceptance criteria |
+| 📊 | [conversation-summary](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/insights/conversation-summary) | Turns raw conversation data into clear themes and next steps |
+
+[See all the skills →](https://github.com/kushmehta16-oss/ai-pm-skills)
+
+### A bit about me
+
+- 📊 Senior PM working on data products, analytics and LLM features
+- 🌍 10+ years in B2B SaaS, across education, banking and enterprise
+- 🛠️ Working with Claude Code, MCP, Notion, Jira, Airtable, Zapier and React
+- 🌱 Learning in public: agent evals, multi-agent workflows and RAG
+
+### Say hello
+
+Building agents for product teams? I'd like to compare notes: [LinkedIn](https://rb.gy/hagzzx)
