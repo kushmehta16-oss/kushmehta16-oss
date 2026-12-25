@@ -31,6 +31,7 @@ I turn the repetitive parts of product work into small, reusable agent skills: f
 - 📊 Senior PM working on data products, analytics and LLM features
 - 🌍 10+ years in B2B SaaS, across education, banking and enterprise
 - 🛠️ Working with Claude Code, MCP, Notion, Jira, Airtable, Zapier and React
+- 🤖 Building agentic, automated workflows with Activepieces and n8n
 - 🌱 Learning in public: agent evals, multi-agent workflows and RAG
 
 ### Say hello
