@@ -23,6 +23,7 @@ I turn the repetitive parts of product work into small, reusable agent skills: f
 | 🧩 | [work-breakdown](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/work-breakdown) | Turns a brief into Jira epics and stories with acceptance criteria |
 | 🎫 | [prd-jira](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/prd-jira) | Turns a PRD section into Jira stories that match the epic's format |
 | 📊 | [conversation-summary](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/insights/conversation-summary) | Turns raw conversation data into clear themes and next steps |
+| ✅ | [llm-judge-eval](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/quality/llm-judge-eval) | Scores an assistant against a golden set with Claude as judge, gates releases on hallucination and sends scores to Datadog |
 
 [See all the skills →](https://github.com/kushmehta16-oss/ai-pm-skills)
 
@@ -32,6 +33,7 @@ I turn the repetitive parts of product work into small, reusable agent skills: f
 - 🌍 10+ years in B2B SaaS, across education, banking and enterprise
 - 🛠️ Working with Claude Code, MCP, Notion, Jira, Airtable, Zapier and React
 - 🤖 Building agentic, automated workflows with Activepieces and n8n
+- ✅ Evaluating LLM assistants: golden datasets from real conversations, Claude as a judge via LangChain, Datadog observability and guardrails against hallucination
 - 🌱 Learning in public: agent evals, multi-agent workflows and RAG
 
 ### Say hello
