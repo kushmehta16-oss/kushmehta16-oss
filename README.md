@@ -15,8 +15,13 @@ I turn the repetitive parts of product work into small, reusable agent skills: f
 | 🥊 | [competitor-analysis](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/competitor-analysis) | Builds a competitor matrix where every claim has a source and a date |
 | 📉 | [funnel-decomposition](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/funnel-decomposition) | Shows whether a drop in sign-ups came from traffic or conversion |
 | 🗂️ | [kaggle-dataset-explorer](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/kaggle-dataset-explorer) | Downloads and profiles public datasets for quick prototypes |
+| 🔬 | [data-analyst](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/data-analyst) | Profiles an export and separates signal from noise before a claim reaches execs |
+| ⚖️ | [rice-model](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/analysis/rice-model) | Scores a backlog by money and by evidence, and tests whether the ranking survives estimate error |
+| 🧮 | [engineering-scenario](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/planning/engineering-scenario) | Shows which plan still holds when estimates slip or the team shrinks |
+| 🔁 | [new-evidence](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/planning/new-evidence) | Decides whether new information changes a decision already made |
 | 📝 | [product-brief](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/product-brief) | Researches a problem and drafts a structured brief in Notion |
 | 🧩 | [work-breakdown](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/work-breakdown) | Turns a brief into Jira epics and stories with acceptance criteria |
+| 🎫 | [prd-jira](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/delivery/prd-jira) | Turns a PRD section into Jira stories that match the epic's format |
 | 📊 | [conversation-summary](https://github.com/kushmehta16-oss/ai-pm-skills/tree/main/insights/conversation-summary) | Turns raw conversation data into clear themes and next steps |
 
 [See all the skills →](https://github.com/kushmehta16-oss/ai-pm-skills)
